@@ -1,0 +1,10 @@
+Buatlah program simulasi antrian di Bank menggunakan struktur data Queue dengan ketentuan sebagai berikut:
+
+1. Menggunakan bahasa Java dan Python
+2. Menggunakan tampilan grafis (GUI)
+3. Fitur ambil antrian: meminta input nama, nomor antrian digenerate otomatis (1,2,3,...)
+4. Fitur tampilkan data dalam antrian: menampilkan nomor dan nama
+5. Fitur panggil antrian: menampilkan nomor dan nama yang dipanggil, disertai panggilan suara
+6. Menggunakan fix-sized array atau linked list untuk struktur data Queue
+
+Buat kode program yang lengkap untuk kedua bahasa.
